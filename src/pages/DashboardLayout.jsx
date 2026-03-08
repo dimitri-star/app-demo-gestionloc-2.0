@@ -83,6 +83,7 @@ export default function DashboardLayout() {
             </div>
           </div>
           <button
+            type="button"
             onClick={() => navigate('/')}
             style={{ display: 'flex', alignItems: 'center', gap: 10, width: '100%', padding: '10px 12px', background: 'none', border: 'none', cursor: 'pointer', borderRadius: 10, fontSize: 14, color: '#9CA3AF', fontWeight: 500 }}
           >
@@ -96,7 +97,12 @@ export default function DashboardLayout() {
       <div style={{ marginLeft: 240, flex: 1, display: 'flex', flexDirection: 'column' }}>
         {/* Top bar */}
         <header style={{ backgroundColor: '#fff', borderBottom: '1px solid #E5E7EB', padding: '0 32px', height: 64, display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: 12, position: 'sticky', top: 0, zIndex: 30 }}>
-          <button style={{ position: 'relative', background: '#F9FAFB', border: '1px solid #E5E7EB', borderRadius: 10, width: 40, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}>
+          <button
+            type="button"
+            onClick={() => {}}
+            aria-label="Notifications"
+            style={{ position: 'relative', background: '#F9FAFB', border: '1px solid #E5E7EB', borderRadius: 10, width: 40, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}
+          >
             <Bell size={18} color="#6B7280" />
             <div style={{ position: 'absolute', top: 8, right: 8, width: 8, height: 8, background: '#E8850C', borderRadius: 50, border: '2px solid #fff' }} />
           </button>

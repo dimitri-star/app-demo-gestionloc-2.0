@@ -111,6 +111,15 @@ export const mockDossiers = [
   },
 ]
 
+// Photos fictives : intérieurs d'appartements uniquement (Unsplash)
+const bienPhotos = [
+  'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&h=400&fit=crop', // salon avec baie vitrée
+  'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop', // salon canapé gris
+  'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop', // living room moderne
+  'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&h=400&fit=crop', // séjour cosy
+  'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&h=400&fit=crop', // intérieur appartement
+]
+
 export const mockBiens = [
   {
     id: 1,
@@ -123,7 +132,7 @@ export const mockBiens = [
     loyer: 950,
     statut: 'loue',
     locataireActuel: { nom: 'Thomas Dupont', depuis: '2024-09-01', fin: '2026-08-31' },
-    photo: null,
+    photo: bienPhotos[0],
     description: 'Bel appartement T2 refait à neuf, double vitrage, parking inclus.',
   },
   {
@@ -137,7 +146,7 @@ export const mockBiens = [
     loyer: 780,
     statut: 'vacant',
     locataireActuel: null,
-    photo: null,
+    photo: bienPhotos[1],
     description: 'Studio lumineux en centre-ville, proche transports.',
   },
   {
@@ -151,7 +160,7 @@ export const mockBiens = [
     loyer: 1100,
     statut: 'loue',
     locataireActuel: { nom: 'Julie Renard', depuis: '2023-11-01', fin: '2025-10-31' },
-    photo: null,
+    photo: bienPhotos[2],
     description: 'T3 spacieux avec balcon, cave et parking.',
   },
   {
@@ -165,7 +174,7 @@ export const mockBiens = [
     loyer: 1450,
     statut: 'loue',
     locataireActuel: { nom: 'Camille Lefebvre', depuis: '2025-01-15', fin: '2027-01-14' },
-    photo: null,
+    photo: bienPhotos[3],
     description: 'Grand T4 Haussmannien, parquet d\'origine, vue dégagée.',
   },
   {
@@ -179,7 +188,7 @@ export const mockBiens = [
     loyer: 1900,
     statut: 'vacant',
     locataireActuel: null,
-    photo: null,
+    photo: bienPhotos[4],
     description: 'Maison de ville avec jardin privatif, garage double.',
   },
 ]
